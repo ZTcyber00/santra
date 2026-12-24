@@ -1,5 +1,5 @@
 window.SANTRA_DATA = {
-  repoUrl: "https://github.com/ZTcyber00/santra.github.io",
+  repoUrl: "https://github.com/ZTcyber00/santra",
   portfolioUrl: "https://ztcyber00.github.io",
   zipUrl: "downloads/zips/santra-source-preview.zip",
   email: "tahaaksin@gmail.com",
